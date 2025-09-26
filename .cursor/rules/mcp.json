@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+      "assistant-ui": {
+        "command": "npx",
+        "args": ["-y", "@assistant-ui/mcp-docs-server"]
+      }
+    }
+  }
+
+
+
+  
